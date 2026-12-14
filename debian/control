@@ -1,0 +1,17 @@
+Source: fonts-dejavu
+Section: community/fonts
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.3), pietoolchain-sdk (>= 0.3.6)
+Standards-Version: 4.7.4
+Homepage: https://dejavu-fonts.github.io/
+Vcs-Git: https://github.com/blueberrypieos/fonts-dejavu.git -b blueberry-pie-os/latest
+Vcs-Browser: https://github.com/blueberrypieos/fonts-dejavu
+Rules-Requires-Root: no
+
+Package: fonts-dejavu
+Architecture: darwin-arm64
+Description: DejaVu TrueType fonts
+ DejaVu Sans, Sans Mono and Serif in their regular, bold, oblique and
+ condensed styles, plus DejaVu Math TeX Gyre. Includes Fontconfig
+ settings for aliases and for hinting at small sizes.
