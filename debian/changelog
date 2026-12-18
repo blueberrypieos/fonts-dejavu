@@ -1,3 +1,10 @@
+fonts-dejavu (2.37+ds1-2) blueberry-pie-os; urgency=medium
+
+  * Remove redundant generic family aliases from the Fontconfig rules
+  * List the shipped font styles in the package description
+
+ -- Maxwell <maxwell@blueberrypieos.com>  Thu, 17 Dec 2026 00:00:00 +0000
+
 fonts-dejavu (2.37+ds1-1) blueberry-pie-os; urgency=medium
 
   * DejaVu 2.37

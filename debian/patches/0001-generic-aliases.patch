@@ -1,0 +1,70 @@
+Description: Remove generic family assignments and aliases from DejaVu rules
+ Let Fontconfig apply its family preferences for sans-serif, monospace and serif.
+Author: Fabian Greffrath <fabian@greffrath.com>
+Origin: upstream, https://github.com/dejavu-fonts/dejavu-fonts/commit/d9ee532b4f0a879372bdb006ac85d7807629ea98
+Bug-Debian: https://bugs.debian.org/753401
+Last-Update: 2026-12-17
+
+--- a/fontconfig/57-dejavu-sans.conf
++++ b/fontconfig/57-dejavu-sans.conf
+@@ -70,18 +70,4 @@
+       <family>DejaVu Sans</family>
+     </accept>
+   </alias>
+-  <!-- Generic name assignment -->
+-  <alias>
+-    <family>DejaVu Sans</family>
+-    <default>
+-      <family>sans-serif</family>
+-    </default>
+-  </alias>
+-  <!-- Generic name aliasing -->
+-  <alias>
+-    <family>sans-serif</family>
+-    <prefer>
+-      <family>DejaVu Sans</family>
+-    </prefer>
+-  </alias>
+ </fontconfig>
+--- a/fontconfig/57-dejavu-sans-mono.conf
++++ b/fontconfig/57-dejavu-sans-mono.conf
+@@ -45,18 +45,4 @@
+       <family>DejaVu Sans Mono</family>
+     </accept>
+   </alias>
+-  <!-- Generic name assignment -->
+-  <alias>
+-    <family>DejaVu Sans Mono</family>
+-    <default>
+-      <family>monospace</family>
+-    </default>
+-  </alias>
+-  <!-- Generic name aliasing -->
+-  <alias>
+-    <family>monospace</family>
+-    <prefer>
+-      <family>DejaVu Sans Mono</family>
+-    </prefer>
+-  </alias>
+ </fontconfig>
+--- a/fontconfig/57-dejavu-serif.conf
++++ b/fontconfig/57-dejavu-serif.conf
+@@ -52,18 +52,4 @@
+       <family>DejaVu Serif</family>
+     </accept>
+   </alias>
+-  <!-- Generic name assignment -->
+-  <alias>
+-    <family>DejaVu Serif</family>
+-    <default>
+-      <family>serif</family>
+-    </default>
+-  </alias>
+-  <!-- Generic name aliasing -->
+-  <alias>
+-    <family>serif</family>
+-    <prefer>
+-      <family>DejaVu Serif</family>
+-    </prefer>
+-  </alias>
+ </fontconfig>

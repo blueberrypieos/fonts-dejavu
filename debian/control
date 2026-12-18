@@ -12,6 +12,10 @@ Rules-Requires-Root: no
 Package: fonts-dejavu
 Architecture: darwin-arm64
 Description: DejaVu TrueType fonts
- DejaVu Sans, Sans Mono and Serif in their regular, bold, oblique and
- condensed styles, plus DejaVu Math TeX Gyre. Includes Fontconfig
- settings for aliases and for hinting at small sizes.
+ DejaVu Sans and Sans Mono come in regular, bold, oblique and bold oblique
+ styles. DejaVu Serif comes in regular, bold, italic and bold italic styles.
+ Sans and Serif also have condensed versions of each style. Sans includes
+ an ExtraLight face.
+ .
+ The package also includes DejaVu Math TeX Gyre and Fontconfig settings
+ for aliases and for hinting at small sizes.
